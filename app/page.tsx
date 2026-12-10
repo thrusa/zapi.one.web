@@ -194,7 +194,38 @@ export default function Home() {
               Tools that help creators ship
             </h2>
 
-            <div className="card-hover mt-8 overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-[#140a20] to-[#0a0712]">
+            <Link href="/apps/emdash" className="group mt-8 block">
+              <div className="card-hover overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-[#07141c] to-[#0a0712]">
+                <div className="grid gap-6 p-7 sm:p-9 md:grid-cols-[auto_1fr_auto] md:items-center">
+                  <Image
+                    src="/apps/emdash/icon.png"
+                    width={96}
+                    height={96}
+                    alt="Emdash app icon"
+                    className="h-20 w-20 rounded-2xl border border-white/10"
+                  />
+                  <div>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <h3 className="font-[var(--font-heading)] text-2xl font-bold tracking-tight">Emdash</h3>
+                      <span className="rounded-full bg-[#3FE0D0]/15 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#3FE0D0]">
+                        Coming soon · macOS
+                      </span>
+                    </div>
+                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+                      A fast, native Mac Markdown editor for the pile of <code className="rounded bg-white/5 px-1 py-0.5 text-[0.85em] text-foreground">.md</code>{" "}
+                      files your agents keep generating. Renders like GitHub, opens instantly, and
+                      fixing a typo changes one line — not three hundred.
+                    </p>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#3FE0D0]">
+                    Read more
+                    <ArrowUpRight className="size-4 transition group-hover:translate-x-0.5" />
+                  </span>
+                </div>
+              </div>
+            </Link>
+
+            <div className="card-hover mt-6 overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-[#140a20] to-[#0a0712]">
               <div className="grid gap-6 p-7 sm:p-9 md:grid-cols-[auto_1fr_auto] md:items-center">
                 <Image
                   src="/pixelmingo_logo.png"

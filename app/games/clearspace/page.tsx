@@ -97,9 +97,14 @@ export default function ClearspacePage() {
                   satisfying combos — with no pressure, no ads, and no interruptions.
                 </p>
                 <div className="mt-7 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
-                  <span className="inline-flex items-center rounded-full bg-[#47C6B8] px-5 py-2 text-sm font-bold text-[#06201d]">
-                    Coming soon to the App Store
-                  </span>
+                  <a
+                    href="https://apps.apple.com/us/app/clearspace-block-puzzle/id6781135583"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center rounded-full bg-[#47C6B8] px-5 py-2 text-sm font-bold text-[#06201d] transition hover:opacity-90"
+                  >
+                    Download on the App Store
+                  </a>
                   <span className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-slate-300">
                     No ads, ever
                   </span>

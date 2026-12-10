@@ -23,11 +23,14 @@ export function SiteFooter() {
               <ul className="space-y-2">
                 <li><Link href="/games" className="text-foreground/80 transition hover:text-foreground">All games</Link></li>
                 <li><Link href="/games/evoleap" className="text-foreground/80 transition hover:text-foreground">EvoLeap</Link></li>
+                <li><Link href="/games/clearspace" className="text-foreground/80 transition hover:text-foreground">Clearspace</Link></li>
               </ul>
             </div>
             <div>
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Products</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Apps</p>
               <ul className="space-y-2">
+                <li><Link href="/apps" className="text-foreground/80 transition hover:text-foreground">All apps</Link></li>
+                <li><Link href="/apps/emdash" className="text-foreground/80 transition hover:text-foreground">Emdash</Link></li>
                 <li>
                   <a href="https://pixelmingo.com" target="_blank" rel="noreferrer" className="text-foreground/80 transition hover:text-foreground">PixelMingo</a>
                 </li>
@@ -38,6 +41,7 @@ export function SiteFooter() {
               <ul className="space-y-2">
                 <li><Link href="/#studio" className="text-foreground/80 transition hover:text-foreground">About</Link></li>
                 <li><a href="mailto:hello@zapi.one" className="text-foreground/80 transition hover:text-foreground">Contact</a></li>
+                <li><a href="mailto:support@zapi.one" className="text-foreground/80 transition hover:text-foreground">Support</a></li>
               </ul>
             </div>
           </div>

@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 const links = [
   { label: "Games", href: "/games" },
+  { label: "Apps", href: "/apps" },
   { label: "Products", href: "/#products" },
   { label: "Studio", href: "/#studio" },
 ];
