@@ -78,10 +78,11 @@ export const games: Game[] = [
       "/games/clearspace/03b-gameplay-night.png",
       "/games/clearspace/09-result.png",
     ],
-    status: "coming-soon",
+    status: "released",
     platform: "iOS",
     genre: "Calm Block Puzzle",
     accent: "#3AAFA9",
+    appStore: "https://apps.apple.com/us/app/clearspace-block-puzzle/id6781135583",
   },
   {
     slug: "brainatlas",

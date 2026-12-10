@@ -16,7 +16,7 @@ const body = IBM_Plex_Sans({
 
 const title = "Zapi.One | Games & Creator Software Studio";
 const description =
-  "Zapi.One is a Brisbane-based interactive studio building original games like EvoLeap and creator-first software like PixelMingo.";
+  "Zapi.One is a Brisbane-based interactive studio building original games like EvoLeap and creator-first software like Emdash for macOS and PixelMingo.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zapi.one"),
