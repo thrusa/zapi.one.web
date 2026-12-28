@@ -106,6 +106,28 @@ export const games: Game[] = [
     genre: "Educational · Quiz Adventure",
     accent: "#F6B94A",
   },
+  {
+    slug: "laboon",
+    name: "Laboon",
+    tagline: "Kids games with no ads, ever",
+    blurb: "Coloring, letters, cakes and more for children from age 3. One price, no subscription, no tracking.",
+    longBlurb:
+      "We were sick of ads and endless subscriptions in the apps our own kids play, so we made Laboon. 128 pictures to color by number, letters to trace, cupcakes and layer cakes to decorate, and 17 games in all. It has one price, it keeps growing, and it never shows a child anything outside the app.",
+    icon: "/games/laboon/icon.png",
+    cover: "/games/laboon/cover.jpg",
+    shots: [
+      "/games/laboon/map.webp",
+      "/games/laboon/color.webp",
+      "/games/laboon/scene.webp",
+      "/games/laboon/cake.webp",
+      "/games/laboon/letters.webp",
+      "/games/laboon/cupcake.webp",
+    ],
+    status: "coming-soon",
+    platform: "iOS",
+    genre: "Kids · Coloring and Learning",
+    accent: "#FF86B4",
+  },
 ];
 
 export const statusLabel: Record<GameStatus, string> = {
