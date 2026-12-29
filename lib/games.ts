@@ -128,6 +128,28 @@ export const games: Game[] = [
     genre: "Kids · Coloring and Learning",
     accent: "#FF86B4",
   },
+  {
+    slug: "fuzzberry-bay",
+    name: "Fuzzberry Bay",
+    tagline: "A pet salon by the sea",
+    blurb: "Wash, cut and style Mallow the sloth, with hair you can snip, dye, brush and curl from any side.",
+    longBlurb:
+      "Meet Mallow, a gentle sloth who loves a new look. Catch leaves, scrub off the mud, share a mango, then invent a haircut: scissors, clippers, dye, brush and curler all work exactly where your finger goes. Save the look in the album, tuck Mallow in and see what tomorrow's dream brings. No ads, no subscription and no tracking.",
+    icon: "/games/fuzzberry-bay/icon.png",
+    cover: "/games/fuzzberry-bay/cover.jpg",
+    shots: [
+      "/games/fuzzberry-bay/shot-home.webp",
+      "/games/fuzzberry-bay/shot-dye.webp",
+      "/games/fuzzberry-bay/shot-brush.webp",
+      "/games/fuzzberry-bay/shot-cut.webp",
+      "/games/fuzzberry-bay/shot-dress.webp",
+      "/games/fuzzberry-bay/shot-sleep.webp",
+    ],
+    status: "coming-soon",
+    platform: "iOS",
+    genre: "Kids · Pet Care and Styling",
+    accent: "#C9A2F2",
+  },
 ];
 
 export const statusLabel: Record<GameStatus, string> = {
