@@ -25,6 +25,7 @@ export function SiteFooter() {
                 <li><Link href="/games/evoleap" className="text-foreground/80 transition hover:text-foreground">EvoLeap</Link></li>
                 <li><Link href="/games/clearspace" className="text-foreground/80 transition hover:text-foreground">Clearspace</Link></li>
                 <li><Link href="/games/laboon" className="text-foreground/80 transition hover:text-foreground">Laboon</Link></li>
+                <li><Link href="/games/fuzzberry-bay" className="text-foreground/80 transition hover:text-foreground">Fuzzberry Bay</Link></li>
               </ul>
             </div>
             <div>
