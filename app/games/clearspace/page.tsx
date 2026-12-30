@@ -6,11 +6,14 @@ import { Wind, CalendarDays, Leaf, Palette, Hand, ShieldCheck } from "lucide-rea
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Clearspace — Create space. Clear your mind. | Zapi.One",
   description:
     "A premium, calm block puzzle for iOS. Place pieces, clear lines, and reset in short, low-pressure sessions. Six themes, a Daily Challenge, Calm Mode — no ads, no manipulation.",
+  alternates: { canonical: "/games/clearspace" },
   openGraph: {
     title: "Clearspace — Create space. Clear your mind.",
     description: "A premium, calm block puzzle for short mental resets. No ads, no pressure.",
@@ -57,6 +60,7 @@ const shots = [
 export default function ClearspacePage() {
   return (
     <>
+      <StructuredData data={gameData("clearspace")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
         {/* Hero */}

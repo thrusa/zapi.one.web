@@ -15,7 +15,9 @@ import {
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
 import { getApp } from "@/lib/apps";
+import { appData } from "@/lib/structured-data";
 
 const app = getApp("emdash")!;
 
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/apps/emdash" },
   openGraph: {
     type: "website",
-    url: "https://zapi.one/apps/emdash",
+    url: "/apps/emdash",
     title: "Emdash — Markdown that keeps your formatting",
     description:
       "A native Mac Markdown editor that renders like GitHub and writes your file back exactly as you wrote it.",
@@ -82,6 +84,7 @@ const features = [
 export default function EmdashPage() {
   return (
     <>
+      <StructuredData data={appData("emdash")} />
       <SiteHeader />
       {/* No bg-background here: the body already paints it, and an opaque background on this
           element would cover the -z-10 hero artwork below. */}

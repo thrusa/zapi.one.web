@@ -1,12 +1,19 @@
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import { ArrowRight, ArrowUpRight, Gamepad2, Boxes, Workflow, MapPin } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
 import { FeaturedHero } from "@/components/site/featured-hero";
 import { games, gameHref, statusLabel } from "@/lib/games";
+import { studioData } from "@/lib/structured-data";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const capabilities = [
   {
@@ -35,6 +42,7 @@ const stats = [
 export default function Home() {
   return (
     <>
+      <StructuredData data={studioData} />
       <SiteHeader />
       <main className="relative overflow-hidden">
         <Image

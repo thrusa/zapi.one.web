@@ -7,11 +7,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "EvoLeap — Trench to Stars | Zapi.One",
   description:
     "A one-finger evolution climber. Start as a single cell in the Mariana Trench, evolve through 16 forms, and climb 13 worlds to the stars. No ads, ever.",
+  alternates: { canonical: "/games/evoleap" },
   openGraph: {
     title: "EvoLeap — Trench to Stars",
     description: "A one-finger evolution climber from the deep sea to the stars. No ads, ever.",
@@ -51,6 +54,7 @@ function Phone({ src, label, className = "" }: { src: string; label: string; cla
 export default function EvoLeapPage() {
   return (
     <>
+      <StructuredData data={gameData("evoleap")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
       {/* Dark game hero */}

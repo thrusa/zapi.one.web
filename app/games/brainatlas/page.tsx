@@ -6,11 +6,14 @@ import { BookOpen, Compass, Flame, Trophy, ShieldCheck, Sparkles } from "lucide-
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Brain Atlas — A daily knowledge adventure | Zapi.One",
   description:
     "A premium general-knowledge quiz-adventure for iOS. Answer beautifully illustrated quizzes across eight topics, then tap Tell Me More to actually learn why. Daily Challenge, an adventure map that adapts to your skill, and no ads. For curious minds aged 7 to adult.",
+  alternates: { canonical: "/games/brainatlas" },
   openGraph: {
     title: "Brain Atlas — A daily knowledge adventure",
     description: "Learn, don't just memorise. A premium quiz-adventure for curious minds aged 7 to adult.",
@@ -60,6 +63,7 @@ function Phone({ src, label }: { src: string; label: string }) {
 export default function BrainAtlasPage() {
   return (
     <>
+      <StructuredData data={gameData("brainatlas")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
         {/* Hero */}

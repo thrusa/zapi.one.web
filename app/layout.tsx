@@ -3,6 +3,8 @@ import { Space_Grotesk, IBM_Plex_Sans } from "next/font/google";
 
 import "./globals.css";
 
+import { siteUrl } from "@/lib/site";
+
 const heading = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-heading",
@@ -19,7 +21,7 @@ const description =
   "Zapi.One is a Brisbane-based interactive studio building original games like EvoLeap and creator-first software like Emdash for macOS and PixelMingo.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://zapi.one"),
+  metadataBase: new URL(siteUrl),
   title,
   description,
   icons: {
@@ -31,7 +33,6 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://zapi.one",
     siteName: "Zapi.One",
     title,
     description,
@@ -44,12 +45,8 @@ export const metadata: Metadata = {
       },
     ],
   },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-    images: ["/og.png"],
-  },
+  // Title, description and image are left out so that each page's own Open Graph values are used.
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

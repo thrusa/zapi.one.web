@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 export const metadata: Metadata = {
   title: "Starforge Squadron — Privacy Policy | Zapi.One",
   description: "Starforge Squadron collects no personal data and contains no ads.",
+  alternates: { canonical: "/games/starforge-squadron/privacy" },
 };
 
 export default function StarforgeSquadronPrivacyPage() {

@@ -6,11 +6,14 @@ import { BadgeDollarSign, Ban, EyeOff, Hand, Undo2, WifiOff } from "lucide-react
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Laboon: coloring and games for small hands | Zapi.One",
   description:
     "Coloring by number, letters, cakes and more for children from age 3. No ads, no subscription, no tracking. Made by parents for their own kids.",
+  alternates: { canonical: "/games/laboon" },
   openGraph: {
     title: "Laboon: coloring and games for small hands",
     description: "No ads, no subscription, no tracking. One price, and it keeps growing.",
@@ -39,6 +42,7 @@ const shots = [
 export default function LaboonPage() {
   return (
     <>
+      <StructuredData data={gameData("laboon")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
         {/* Hero */}

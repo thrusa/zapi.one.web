@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 export const metadata: Metadata = {
   title: "Clearspace — Privacy Policy | Zapi.One",
   description: "Clearspace collects no personal data, requires no account, and contains no ads.",
+  alternates: { canonical: "/games/clearspace/privacy" },
 };
 
 export default function ClearspacePrivacyPage() {

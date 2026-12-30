@@ -11,6 +11,7 @@ import { games, gameHref, statusLabel } from "@/lib/games";
 export const metadata: Metadata = {
   title: "Games | Zapi.One",
   description: "Original games crafted by ZAPI PTY LTD — hand-built worlds, deep systems, and no ads, ever.",
+  alternates: { canonical: "/games" },
 };
 
 export default function GamesPage() {

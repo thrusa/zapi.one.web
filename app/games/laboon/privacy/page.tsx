@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 export const metadata: Metadata = {
   title: "Laboon: privacy policy | Zapi.One",
   description: "Laboon collects no data from children or grown-ups, needs no account, and has no ads.",
+  alternates: { canonical: "/games/laboon/privacy" },
 };
 
 const parts = [
