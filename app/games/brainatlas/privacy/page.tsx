@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Brain Atlas — Privacy Policy | Zapi.One",
   description:
     "Brain Atlas collects no personal data, requires no account, contains no ads, and does not track you. Analytics are anonymous and purchases are handled by Apple.",
+  alternates: { canonical: "/games/brainatlas/privacy" },
 };
 
 export default function BrainAtlasPrivacyPage() {

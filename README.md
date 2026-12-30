@@ -33,6 +33,9 @@ variable to set.
 | `components/ui/` | Button, card, badge |
 | `lib/games.ts` | Game catalogue — the single source of truth for games |
 | `lib/apps.ts` | App catalogue — the same, for desktop software |
+| `lib/site.ts` | The site's one address, `https://www.zapi.one`; canonicals and the sitemap use it |
+| `lib/structured-data.ts` | schema.org data for search engines, built from the catalogues |
+| `app/robots.ts`, `app/sitemap.ts` | `/robots.txt` and `/sitemap.xml`; the sitemap lists the catalogues by itself |
 | `public/` | Images, grouped `games/<slug>/` and `apps/<slug>/` |
 
 ## Design system
@@ -87,7 +90,8 @@ Screenshots on app pages are real captures of the shipping app, never mockups.
   (`components/site/featured-hero.tsx` is the example).
 - Always `next/image` with explicit `width`/`height`, or `fill` inside a sized parent.
 - Decorative images get `alt=""` and `aria-hidden`; meaningful ones get a real description.
-- Every page exports `metadata`, including Open Graph for anything shareable.
+- Every page exports `metadata` with its own `alternates.canonical`, and Open Graph for anything
+  shareable. A game or app page also renders `<StructuredData>`.
 - `npm run build` type-checks. Get it green before pushing.
 
 ## Legal

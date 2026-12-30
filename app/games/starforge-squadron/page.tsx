@@ -6,11 +6,14 @@ import { Crosshair, Pickaxe, Rocket, FlaskConical, Store, ShieldCheck } from "lu
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Starforge Squadron — Fight · Mine · Extract | Zapi.One",
   description:
     "A sleek premium 2.5D mobile space fighter. Rebuild a lost squadron across five living worlds — fly forward-runner missions, mine asteroids, trade, research, and uncover an ancient gate mystery. No ads, no pay-to-win.",
+  alternates: { canonical: "/games/starforge-squadron" },
   openGraph: {
     title: "Starforge Squadron — Fight · Mine · Extract",
     description: "Rebuild a lost squadron across five living worlds in a premium 2.5D space fighter.",
@@ -53,6 +56,7 @@ const worlds = [
 export default function StarforgeSquadronPage() {
   return (
     <>
+      <StructuredData data={gameData("starforge-squadron")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
         {/* Hero */}

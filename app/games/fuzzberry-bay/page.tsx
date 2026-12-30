@@ -6,11 +6,14 @@ import { BadgeDollarSign, Ban, Clock, EyeOff, Undo2, WifiOff } from "lucide-reac
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
+import { StructuredData } from "@/components/site/structured-data";
+import { gameData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "Fuzzberry Bay: wash, cut and style a sloth | Zapi.One",
   description:
     "A gentle pet salon by the sea. Cut, dye, brush and curl Mallow the sloth's hair any way you like. No ads, no subscription, no tracking.",
+  alternates: { canonical: "/games/fuzzberry-bay" },
   openGraph: {
     title: "Fuzzberry Bay",
     description: "Meet Mallow, a gentle sloth who loves a new look. No ads, no subscription, no tracking.",
@@ -48,6 +51,7 @@ const promises = [
 export default function FuzzberryBayPage() {
   return (
     <>
+      <StructuredData data={gameData("fuzzberry-bay")} />
       <SiteHeader />
       <main className="bg-background text-foreground">
         {/* Hero */}

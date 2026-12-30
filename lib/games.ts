@@ -161,3 +161,7 @@ export const statusLabel: Record<GameStatus, string> = {
 export function gameHref(g: Game) {
   return g.href ?? `/games/${g.slug}`;
 }
+
+export function getGame(slug: string) {
+  return games.find((g) => g.slug === slug);
+}

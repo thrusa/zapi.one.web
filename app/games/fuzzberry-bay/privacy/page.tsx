@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 export const metadata: Metadata = {
   title: "Fuzzberry Bay: privacy policy | Zapi.One",
   description: "Fuzzberry Bay collects no data from children or grown-ups, needs no account, and has no ads.",
+  alternates: { canonical: "/games/fuzzberry-bay/privacy" },
 };
 
 const parts = [

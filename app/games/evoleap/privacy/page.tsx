@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site/site-footer";
 export const metadata: Metadata = {
   title: "EvoLeap — Privacy Policy | Zapi.One",
   description: "EvoLeap collects no personal data and contains no ads.",
+  alternates: { canonical: "/games/evoleap/privacy" },
 };
 
 export default function EvoLeapPrivacyPage() {
