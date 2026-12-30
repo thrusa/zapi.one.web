@@ -160,7 +160,7 @@ export default function FuzzberryBayPage() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
               <h2 className="font-semibold">Privacy</h2>
-              <p className="mt-1 text-sm text-muted-foreground">No accounts, no tracking, no ads. Mallow and the album stay on your device.</p>
+              <p className="mt-1 text-sm text-muted-foreground">No accounts, no tracking, no ads. Mallow and the album stay on your device and in your own iCloud.</p>
               <Button asChild variant="outline" className="mt-4">
                 <Link href="/games/fuzzberry-bay/privacy">Privacy policy</Link>
               </Button>
