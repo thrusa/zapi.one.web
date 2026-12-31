@@ -30,7 +30,7 @@ export default function FuzzberryBayPrivacyPage() {
           <div className="mx-auto max-w-3xl space-y-6">
             <p className="text-sm text-muted-foreground">Fuzzberry Bay, by ZAPI PTY LTD</p>
             <h1 className="text-3xl font-bold tracking-tight">Privacy policy</h1>
-            <p className="text-sm text-muted-foreground">Last updated: 30 December 2026</p>
+            <p className="text-sm text-muted-foreground">Last updated: 31 December 2026</p>
             <p>This policy covers the Fuzzberry Bay game for iPhone and iPad.</p>
             <div className="space-y-5 text-sm leading-relaxed text-muted-foreground">
               {parts.map((p) => (
