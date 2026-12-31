@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fuzzberry Bay",
     description: "Meet Mallow, a gentle sloth who loves a new look. No ads, no subscription, no tracking.",
-    images: ["/games/fuzzberry-bay/cover.jpg"],
+    images: ["/games/fuzzberry-bay/friends-cover.jpg"],
   },
 };
 
@@ -62,7 +62,7 @@ export default function FuzzberryBayPage() {
         <section className="relative overflow-hidden bg-[#0C3B4A] text-white">
           <div className="relative h-[46vw] max-h-[620px] min-h-[300px] w-full">
             <Image
-              src="/games/fuzzberry-bay/cover.jpg"
+              src="/games/fuzzberry-bay/friends-cover.jpg"
               fill
               priority
               sizes="100vw"

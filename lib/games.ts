@@ -136,7 +136,7 @@ export const games: Game[] = [
     longBlurb:
       "Meet Mallow, a gentle sloth who loves a new look. Catch leaves, scrub off the mud, share a mango, then invent a haircut: scissors, clippers, dye, brush and curler all work exactly where your finger goes. Save the look in the album, tuck Mallow in and see what tomorrow's dream brings. No ads, no subscription and no tracking.",
     icon: "/games/fuzzberry-bay/icon.png",
-    cover: "/games/fuzzberry-bay/cover.jpg",
+    cover: "/games/fuzzberry-bay/friends-cover.jpg",
     shots: [
       "/games/fuzzberry-bay/shot-style.webp",
       "/games/fuzzberry-bay/shot-map.webp",
