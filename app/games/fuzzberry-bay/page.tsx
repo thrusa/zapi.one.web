@@ -12,31 +12,35 @@ import { gameData } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Fuzzberry Bay: wash, cut and style a sloth | Zapi.One",
   description:
-    "A gentle pet salon by the sea. Cut, dye, brush and curl Mallow the sloth's hair any way you like. No ads, no subscription, no tracking.",
+    "A gentle pet salon by the sea. Cut, dye, brush and curl Mallow the sloth's hair, explore twelve places and earn new friends by playing. No ads, no subscription, no tracking.",
   alternates: { canonical: "/games/fuzzberry-bay" },
   openGraph: {
     title: "Fuzzberry Bay",
     description: "Meet Mallow, a gentle sloth who loves a new look. No ads, no subscription, no tracking.",
-    images: ["/games/fuzzberry-bay/cover.jpg"],
+    images: ["/games/fuzzberry-bay/friends-cover.jpg"],
   },
 };
 
 const shots = [
-  { src: "/games/fuzzberry-bay/shot-home.webp", label: "Meet Mallow" },
-  { src: "/games/fuzzberry-bay/shot-dye.webp", label: "Dye just the tips" },
-  { src: "/games/fuzzberry-bay/shot-brush.webp", label: "Brush it to one side" },
-  { src: "/games/fuzzberry-bay/shot-cut.webp", label: "Cut it any way you like" },
-  { src: "/games/fuzzberry-bay/shot-dress.webp", label: "Match a poncho and a clip" },
-  { src: "/games/fuzzberry-bay/shot-sleep.webp", label: "Tuck Mallow in" },
+  { src: "/games/fuzzberry-bay/shot-style.webp", label: "Dye, brush, curl and cut" },
+  { src: "/games/fuzzberry-bay/shot-map.webp", label: "Twelve places on one map" },
+  { src: "/games/fuzzberry-bay/shot-pizza.webp", label: "Bake a pizza and share it" },
+  { src: "/games/fuzzberry-bay/shot-bath.webp", label: "Foam, warm water, fluffy fur" },
+  { src: "/games/fuzzberry-bay/shot-beach.webp", label: "Dig for treasure at the Beach" },
+  { src: "/games/fuzzberry-bay/shot-nails.webp", label: "Paint every claw" },
+  { src: "/games/fuzzberry-bay/shot-booth.webp", label: "Funny faces in the Photo Booth" },
+  { src: "/games/fuzzberry-bay/shot-garden.webp", label: "Run through the sprinkler" },
+  { src: "/games/fuzzberry-bay/shot-spa.webp", label: "A clay mask at the Spa" },
+  { src: "/games/fuzzberry-bay/shot-night.webp", label: "One big bed for everyone" },
 ];
 
-const plans = [
-  { src: "/games/fuzzberry-bay/map.webp", w: 1600, h: 1200, t: "A map to explore", d: "Drag around the bay and tap a place to go there." },
-  { src: "/games/fuzzberry-bay/pizza.webp", w: 1200, h: 800, t: "The Pizza Store", d: "Spread the sauce, pick the toppings and share a slice." },
-  { src: "/games/fuzzberry-bay/nails.webp", w: 1200, h: 800, t: "The Nail Salon", d: "A different color for every claw." },
-  { src: "/games/fuzzberry-bay/spa.webp", w: 1200, h: 800, t: "The Spa", d: "Warm water, a clay mask and cucumber slices." },
-  { src: "/games/fuzzberry-bay/puddles.webp", w: 1200, h: 800, t: "Play outside", d: "Sprinklers, muddy puddles and a ball to throw." },
-  { src: "/games/fuzzberry-bay/friends.webp", w: 1200, h: 800, t: "New friends", d: "Friends arrive because of how you play, never because you paid." },
+const facts = [
+  { t: "Hair that is really there", d: "Scissors, clippers, combs, dye, curlers and hair ties work exactly where the finger goes, from every side." },
+  { t: "Clothes in layers", d: "A shirt, a poncho, glasses, a hat and a pair of wings, all worn at once." },
+  { t: "From baby to grown-up", d: "Mallow starts with a bottle and a lullaby and grows up over a few naps." },
+  { t: "Friends who come to stay", d: "An otter, a kitten and a snow leopard arrive one at a time, after days of play. They are never for sale." },
+  { t: "Things to find", d: "Ideas to try, treasures in the sand, stories at bedtime and old tunes to play in the puddle." },
+  { t: "No way to lose", d: "No score, no clock and no streak. A day without the game costs nothing." },
 ];
 
 const promises = [
@@ -45,7 +49,7 @@ const promises = [
   { icon: EyeOff, t: "No tracking", d: "No account, and the game collects nothing about you or your child." },
   { icon: Clock, t: "You choose the play time", d: "Set daily minutes behind a grown-up check. When time is up, Mallow says goodnight." },
   { icon: Undo2, t: "Nothing to lose", d: "Every snip can be undone, hair grows back, and Mallow is never sad that you were away." },
-  { icon: WifiOff, t: "Plays offline", d: "The game needs the internet only to buy or restore the full version." },
+  { icon: WifiOff, t: "Plays offline", d: "The game needs the internet only to buy or restore the full version, and to keep a copy in your own iCloud." },
 ];
 
 export default function FuzzberryBayPage() {
@@ -58,12 +62,12 @@ export default function FuzzberryBayPage() {
         <section className="relative overflow-hidden bg-[#0C3B4A] text-white">
           <div className="relative h-[46vw] max-h-[620px] min-h-[300px] w-full">
             <Image
-              src="/games/fuzzberry-bay/cover.jpg"
+              src="/games/fuzzberry-bay/friends-cover.jpg"
               fill
               priority
               sizes="100vw"
-              alt="Mallow the sloth waving on a green pouf with a red panda, an otter, a rabbit, a kitten and a puppy, in front of a lagoon and a great mountain"
-              className="object-cover object-[50%_62%]"
+              alt="An otter, Mallow the sloth, a snow leopard and a kitten side by side on the beach, in front of a lagoon and a great mountain"
+              className="object-cover object-[50%_72%]"
             />
             <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-[#0C3B4A] to-transparent" aria-hidden />
           </div>
@@ -87,7 +91,7 @@ export default function FuzzberryBayPage() {
           <div className="container">
             <h2 className="text-center font-[var(--font-heading)] text-2xl font-bold tracking-tight sm:text-3xl">A day with Mallow</h2>
             <p className="mx-auto mt-3 max-w-xl text-center text-muted-foreground">
-              Catch leaves, scrub off the mud, share a mango, invent a haircut and save it in the album.
+              Catch leaves, scrub off the mud, bake a pizza, invent a haircut and save it in the album. These are pictures from the game.
             </p>
             <div className="mt-10 flex gap-7 overflow-x-auto pb-4 hide-scrollbar">
               {shots.map((s) => (
@@ -100,23 +104,17 @@ export default function FuzzberryBayPage() {
           </div>
         </section>
 
-        {/* Plans */}
+        {/* In the game */}
         <section className="bg-[#0C3B4A] py-14 text-white sm:py-16">
           <div className="container">
             <div className="mx-auto max-w-6xl">
-              <h2 className="text-center font-[var(--font-heading)] text-2xl font-bold tracking-tight sm:text-3xl">Next around the bay</h2>
-              <p className="mx-auto mt-3 max-w-xl text-center text-white/85">
-                These places are still on the drawing board. The pictures are concept art, not screens from the game.
-              </p>
-              <div className="mt-10 grid gap-x-7 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-                {plans.map((p) => (
-                  <figure key={p.src}>
-                    <Image src={p.src} width={p.w} height={p.h} alt="" className="aspect-[3/2] h-auto w-full rounded-2xl object-cover" />
-                    <figcaption className="mt-3">
-                      <h3 className="font-semibold">{p.t}</h3>
-                      <p className="mt-1 text-sm text-white/80">{p.d}</p>
-                    </figcaption>
-                  </figure>
+              <h2 className="text-center font-[var(--font-heading)] text-2xl font-bold tracking-tight sm:text-3xl">What there is to do</h2>
+              <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+                {facts.map((f) => (
+                  <div key={f.t}>
+                    <h3 className="font-semibold">{f.t}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-white/85">{f.d}</p>
+                  </div>
                 ))}
               </div>
             </div>
@@ -139,8 +137,8 @@ export default function FuzzberryBayPage() {
               ))}
             </div>
             <p className="mx-auto mt-12 max-w-2xl text-center text-sm leading-relaxed text-muted-foreground">
-              Playing, washing, feeding, sleeping, scissors, growing, brushing and three hair colors are free, with no time limit.
-              One in-app purchase opens the clippers and patterns, curls, every color and every outfit.
+              Five of the twelve places are free, with no time limit: the Salon, the Garden, the Bath House, the Picnic Deck and the
+              Moon Hut. One in-app purchase opens the other seven, the friends to earn by playing, and every tool, color and outfit.
             </p>
           </div>
         </section>
@@ -160,7 +158,7 @@ export default function FuzzberryBayPage() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
               <h2 className="font-semibold">Privacy</h2>
-              <p className="mt-1 text-sm text-muted-foreground">No accounts, no tracking, no ads. Mallow and the album stay on your device.</p>
+              <p className="mt-1 text-sm text-muted-foreground">No accounts, no tracking, no ads. Mallow and the album stay on your device and in your own iCloud.</p>
               <Button asChild variant="outline" className="mt-4">
                 <Link href="/games/fuzzberry-bay/privacy">Privacy policy</Link>
               </Button>
