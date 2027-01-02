@@ -17,7 +17,7 @@ const sections: [string, string[]][] = [
     "It also has no network access. Apple’s App Sandbox only lets an app use the network if the app declares that it does. Offcuts does not, so macOS blocks it.",
   ]],
   ["What it looks at", [
-    "You choose which folders Offcuts may look through, starting with your home folder. In those folders it reads the names, sizes and dates of files and folders, and adds them up.",
+    "You choose which folders Offcuts may look through, starting with your own folder, the one with your name that holds your Desktop, Documents and Downloads. In those folders it reads the names, sizes and dates of files and folders, and adds them up.",
     "It opens very few files, and only to describe what it found: git’s own records in a worktree, to warn you about changes that are not committed or pushed; the file in which Simulator keeps a simulator’s name; and, on your disk, the list of names in folders such as Xcode archives. It does not open your documents, photos, messages or source code.",
     "It does not look inside other apps’ private containers, Mail, Messages, Safari, your Photos library or iCloud Drive.",
   ]],
