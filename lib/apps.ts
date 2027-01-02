@@ -44,6 +44,31 @@ export const apps: DesktopApp[] = [
     requirements: "macOS 26 or later. Apple silicon and Intel.",
     price: "Paid, one-time. No subscription, no ads, no account.",
   },
+  {
+    slug: "offcuts",
+    name: "Offcuts",
+    tagline: "See what your dev tools left behind",
+    blurb:
+      "A native Mac app that finds old builds, package caches, simulators, git worktrees and installers, says what happens if each one goes, and moves the ones you choose to the Trash.",
+    longBlurb:
+      "Your Mac says System Data takes up hundreds of gigabytes. Offcuts shows you what that is. It names what your tools left on the disk, from Xcode builds and simulators to package caches, git worktrees and AI tool downloads, and says what happens if each one goes. What you choose moves to the Trash, where you can put it back or empty it.",
+    icon: "/apps/offcuts/icon.png",
+    cover: "/apps/offcuts/keyart.png",
+    shots: [
+      { src: "/apps/offcuts/shot-everything.png", caption: "Everything your tools left behind, by size" },
+      { src: "/apps/offcuts/shot-category.png", caption: "Package caches, each with what happens if it goes" },
+      { src: "/apps/offcuts/shot-drill.png", caption: "One Rust project's build output, down to its folders" },
+      { src: "/apps/offcuts/shot-worktree.png", caption: "A git worktree with work that is not committed" },
+      { src: "/apps/offcuts/shot-trash.png", caption: "What you moved to the Trash, ready to put back or empty" },
+      { src: "/apps/offcuts/shot-dark.png", caption: "Light and dark, following the system" },
+    ],
+    status: "coming-soon",
+    platform: "macOS",
+    category: "Utilities · Developer Tools",
+    accent: "#F0A500",
+    requirements: "macOS 26 or later. Apple silicon and Intel.",
+    price: "Paid, one-time. No subscription, no ads, no account.",
+  },
 ];
 
 export const appStatusLabel: Record<AppStatus, string> = {

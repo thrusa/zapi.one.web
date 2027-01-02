@@ -33,6 +33,7 @@ export function SiteFooter() {
               <ul className="space-y-2">
                 <li><Link href="/apps" className="text-foreground/80 transition hover:text-foreground">All apps</Link></li>
                 <li><Link href="/apps/emdash" className="text-foreground/80 transition hover:text-foreground">Emdash</Link></li>
+                <li><Link href="/apps/offcuts" className="text-foreground/80 transition hover:text-foreground">Offcuts</Link></li>
                 <li>
                   <a href="https://pixelmingo.com" target="_blank" rel="noreferrer" className="text-foreground/80 transition hover:text-foreground">PixelMingo</a>
                 </li>
