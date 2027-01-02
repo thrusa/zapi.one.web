@@ -33,8 +33,8 @@ const faqs = [
     a: "Yes, until you empty it. Open In the Trash and click Put Back, and it returns to where it was. After it is emptied it is gone, unless you have a backup.",
   },
   {
-    q: "Why does it ask for my home folder?",
-    a: "Apple does not let an App Store app look at your files until you choose a folder yourself. Most leftovers are in your home folder, so Offcuts asks for that one. You can add or remove folders in Settings.",
+    q: "Why does it ask for a folder the first time?",
+    a: "Apple does not let an App Store app look at your files until you say so. When you click Scan my Mac, a window opens with the right folder already chosen: the one with your name, where your Desktop, Documents, Downloads and developer tools keep their files. Click Allow without choosing anything else. You do this once, and you can add or remove folders in Settings.",
   },
   {
     q: "I emptied the Trash, but the free space did not change. Why?",
