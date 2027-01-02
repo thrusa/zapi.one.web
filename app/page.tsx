@@ -233,6 +233,36 @@ export default function Home() {
               </div>
             </Link>
 
+            <Link href="/apps/offcuts" className="group mt-6 block">
+              <div className="card-hover overflow-hidden rounded-3xl border border-white/10 bg-[#141b52]">
+                <div className="grid gap-6 p-7 sm:p-9 md:grid-cols-[auto_1fr_auto] md:items-center">
+                  <Image
+                    src="/apps/offcuts/icon.png"
+                    width={96}
+                    height={96}
+                    alt="Offcuts app icon"
+                    className="h-20 w-20"
+                  />
+                  <div>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <h3 className="font-[var(--font-heading)] text-2xl font-bold tracking-tight">Offcuts</h3>
+                      <span className="rounded-full bg-[#F0A500]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#FFC94D]">
+                        Coming soon · macOS
+                      </span>
+                    </div>
+                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#C5CCF0] sm:text-base">
+                      Finds what your developer tools left on your disk, says what happens if each
+                      thing goes, and moves the ones you choose to the Trash.
+                    </p>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#FFC94D]">
+                    Read more
+                    <ArrowUpRight className="size-4 transition group-hover:translate-x-0.5" />
+                  </span>
+                </div>
+              </div>
+            </Link>
+
             <div className="card-hover mt-6 overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-[#140a20] to-[#0a0712]">
               <div className="grid gap-6 p-7 sm:p-9 md:grid-cols-[auto_1fr_auto] md:items-center">
                 <Image

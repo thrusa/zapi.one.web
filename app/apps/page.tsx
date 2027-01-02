@@ -10,7 +10,7 @@ import { apps, appHref, appStatusLabel } from "@/lib/apps";
 export const metadata: Metadata = {
   title: "Apps | Zapi.One",
   description:
-    "Desktop and creator software from Zapi.One, including Emdash — a native Mac Markdown editor that keeps your formatting.",
+    "Desktop and creator software from Zapi.One, including Emdash, a native Mac Markdown editor, and Offcuts, which clears what developer tools leave on your disk.",
   alternates: { canonical: "/apps" },
 };
 
